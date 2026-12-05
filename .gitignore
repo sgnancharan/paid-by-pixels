@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-ssr/
+*.local
+
+# Private environment files (preserve .env.example)
+.env
+.env.*
+!.env.example
+
+# Test, artifacts & coverage outputs
+artifacts/
+test-results/
+playwright-report/
+blob-report/
+coverage/
+
+# Project-local Phase backups & archives
+backup-phase*/
+.export-staging/
+*.zip
+
+# Temporary logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
